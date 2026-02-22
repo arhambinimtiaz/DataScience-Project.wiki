@@ -1,1 +1,1 @@
-[mn](https://github.com/arhambinimtiaz/DataScience-Project/wiki/Meeting-page)hello
+[Meeting notes](https://github.com/arhambinimtiaz/DataScience-Project/wiki/Meeting-page[mn](https://github.com/arhambinimtiaz/DataScience-Project/wiki/Meeting-page) hello
